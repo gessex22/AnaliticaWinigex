@@ -1,0 +1,35 @@
+body {
+  background-color: aliceblue;
+}
+
+.appName {
+  margin-top: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    width: 40vw;
+  }
+}
+
+.analitica {
+  width: 90vw;
+  display: flex;
+  justify-content: center;
+  margin-top: 15vh;
+}
+
+.miniatura {
+   
+    width: 10vw;
+    max-height: 20vh;
+     border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px; 
+  
+}
+
+.card-body-refactored{
+ display: flex;
+ align-items: center;
+}
